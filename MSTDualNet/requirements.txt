@@ -1,0 +1,10 @@
+torch==2.1.2
+numpy
+scipy
+scikit-learn
+pandas
+tqdm
+einops
+mne
+moabb
+ptflops
